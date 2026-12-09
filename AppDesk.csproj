@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>AppDesk</AssemblyName>
+    <ApplicationIcon>Assets\AppDesk.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.8.6</Version>
+    <AssemblyTitle>AppDesk</AssemblyTitle>
+    <Product>AppDesk</Product>
+    <Description>Windows uygulamalarını tek ekranda aç ve yönet.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\AppDesk.ico" />
+  </ItemGroup>
+</Project>
